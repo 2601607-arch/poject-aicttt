@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Technology Department</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2>Creative Technology</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#admission">Admission</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Creative Technology Department</h1>
+            <p>
+                Explore technology, creativity and innovation.
+                Build your future with quality education and modern skills.
+            </p>
+            <a href="#programs" class="btn">Explore Programs</a>
+        </div>
+    </section>
+
+    <!-- Academic Programs -->
+    <section id="programs" class="section">
+        <h2>Academic Programs</h2>
+        <p class="section-intro">Explore our academic programs.</p>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Software Engineering">
+                <h3>BS Software Engineering</h3>
+                <p>Learn software development, programming and modern software technologies.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600" alt="Artificial Intelligence">
+                <h3>BS Artificial Intelligence</h3>
+                <p>Explore machine learning, intelligent systems and artificial intelligence.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Computer Science">
+                <h3>BS Computer Science</h3>
+                <p>Study computing, algorithms, databases and computer technologies.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Faculty Members -->
+    <section id="faculty" class="section faculty-section">
+        <h2>Our Faculty Members</h2>
+        <p class="section-intro">Meet our department faculty.</p>
+
+        <div class="container">
+
+            <div class="card faculty-card">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500" alt="Dean">
+                <h3>Dr.Zulfiqar Khan </h3>
+                <p>Dean</p>
+            </div>
+
+            <div class="card faculty-card">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500" alt="Head of Department">
+                <h3>Dr.Shareef Hussain</h3>
+                <p>Head of Department (HoD)</p>
+            </div>
+
+            <div class="card faculty-card">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=500" alt="Favourite Faculty">
+                <h3>Mr.Waseem Waheed</h3>
+                <p>Favourite Faculty Member</p>
+            </div>
+
+            <div class="card faculty-card">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=500" alt="Class Advisor">
+                <h3>Mr.Ali Peerzada </h3>
+                <p>Class Advisor</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Admission Inquiry -->
+    <section id="admission" class="section">
+        <h2>Admission Inquiry</h2>
+        <p class="section-intro">Fill out the form to get admission information.</p>
+
+        <div class="form-container">
+
+            <form id="admissionForm">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" placeholder="03XXXXXXXXX or +923XXXXXXXXX" required>
+
+                <label for="program">Select Academic Program</label>
+                <select id="program" required>
+                    <option value="">Choose a Program</option>
+                    <option value="BS Software Engineering">BS Software Engineering</option>
+                    <option value="BS Artificial Intelligence">BS Artificial Intelligence</option>
+                    <option value="BS Computer Science">BS Computer Science</option>
+                </select>
+
+                <label for="message">Inquiry Description</label>
+                <textarea id="message" rows="4" placeholder="Write your inquiry here" required></textarea>
+
+                <button type="submit">Submit Inquiry</button>
+
+                <p id="successMessage"></p>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Creative Technology Department. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
